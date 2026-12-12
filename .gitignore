@@ -1,0 +1,17 @@
+# Ignora tutto di default
+*
+
+# Traccia solo .gitignore e i file/cartelle dei notebook
+!.gitignore
+!notebooks/
+!notebooks/**
+!*.ipynb
+
+# Escludi sempre checkpoint, ambienti virtuali e dati
+.ipynb_checkpoints/
+__pycache__/
+V_env/
+venv/
+.venv/
+data/
+notebooks/figure.png
