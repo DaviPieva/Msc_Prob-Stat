@@ -20,3 +20,7 @@ notebooks/figure.png
 /README.md
 /LICENSE
 /environment.yml
+
+# Dati e file CSV
+data/
+*.csv
