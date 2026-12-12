@@ -1,9 +1,0 @@
-name: CorsoProbabilitaStatistica
-
-dependencies:
-  - numpy
-  - matplotlib
-  - scipy
-  - pandas
-  - seaborn
-

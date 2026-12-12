@@ -15,3 +15,8 @@ venv/
 .venv/
 data/
 notebooks/figure.png
+
+# File del corso da non versionare
+/README.md
+/LICENSE
+/environment.yml
